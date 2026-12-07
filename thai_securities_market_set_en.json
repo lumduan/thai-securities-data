@@ -77,7 +77,7 @@
     "market": "SET",
     "industry": "Resources",
     "sector": "Energy & Utilities",
-    "address": "944 Mitrtown Office Tower Unit 1606, 16th floor, Rama 4 Road, Wangmai, Pathumwan Bangkok",
+    "address": "319 Chamchuri Square Building, 25th floor, Units 4-6, Phaya, Thai Road, Pathum Wan Subdistrict, Pathum Wan District Bangkok",
     "zip": "10330",
     "tel": "0-2219-1642",
     "fax": "0-2219-1662",
@@ -2021,9 +2021,9 @@
     "market": "SET",
     "industry": "Property & Construction",
     "sector": "Property Fund & REITs",
-    "address": "319 Chamchuri Square, 29th Floor, Phayathai Road, Pathumwan Sub-district, Pathumwan District Bangkok",
-    "zip": "10330",
-    "tel": "0-2200-9999 Ext. 3681-4",
+    "address": "92 Central Park Offices, 28th, 29th Floor, Rama IV Road, Si Lom, Bang Rak Bangkok",
+    "zip": "10500",
+    "tel": "0-2200-9999 Ext. 5401",
     "fax": "0-2636-3545",
     "web": "www.dtcreit.com"
   },
@@ -7128,16 +7128,16 @@
     "web": "www.thantawan.com"
   },
   {
-    "symbol": "THRE",
-    "name": "THAI REINSURANCE PUBLIC COMPANY LIMITED",
+    "symbol": "THREH",
+    "name": "THAIRE GROUP HOLDINGS PUBLIC COMPANY LIMITED",
     "market": "SET",
     "industry": "Financials",
     "sector": "Insurance",
-    "address": "100/3-4, Sathorn Nakorn Tower, 3rd - 4th Floor, North Sathorn Road, Silom, Bang Rak Bangkok",
+    "address": "100/4 Sathorn Nakorn Tower, 4th Floor, North Sathorn Road, Silom, Bang Rak Bangkok",
     "zip": "10500",
-    "tel": "0-2660-6111, 0-2666-8088",
-    "fax": "0-2660-6100, 0-2666-8080",
-    "web": "www.thaire.co.th"
+    "tel": "0-2660-6111",
+    "fax": "0-2666-8088",
+    "web": "www.thaireholding.co.th"
   },
   {
     "symbol": "THREL",
