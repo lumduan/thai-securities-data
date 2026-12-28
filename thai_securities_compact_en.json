@@ -1500,6 +1500,12 @@
     "sector": "Media & Publishing"
   },
   {
+    "symbol": "FINNO",
+    "name": "FINNOMENA PUBLIC COMPANY LIMITED",
+    "market": "SET",
+    "sector": "Finance & Securities"
+  },
+  {
     "symbol": "FLE",
     "name": "Frontline Engineering Public Company Limited",
     "market": "mai",
@@ -1702,12 +1708,6 @@
     "name": "GREEN RESOURCES PUBLIC COMPANY LIMITED",
     "market": "SET",
     "sector": "Energy & Utilities"
-  },
-  {
-    "symbol": "GROREIT",
-    "name": "GRANDE ROYAL ORCHID HOSPITALITY REAL ESTATE INVESTMENT TRUST WITH BUY-BACK CONDITION",
-    "market": "SET",
-    "sector": "Property Fund & REITs"
   },
   {
     "symbol": "GST",

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T03:50:38.572881",
+  "last_updated": "2026-12-28T03:52:23.507403",
   "total_securities": 929,
   "markets": {
     "SET": 700,
@@ -16,7 +16,7 @@
     "Electronic Components": 8,
     "Energy & Utilities": 60,
     "Fashion": 19,
-    "Finance & Securities": 40,
+    "Finance & Securities": 41,
     "Food & Beverage": 59,
     "Health Care Services": 30,
     "Home & Office Products": 12,
@@ -30,7 +30,7 @@
     "Petrochemicals & Chemicals": 13,
     "Professional Services": 6,
     "Property Development": 59,
-    "Property Fund & REITs": 56,
+    "Property Fund & REITs": 55,
     "Steel and Metal Products": 23,
     "Tourism & Leisure": 16,
     "Transportation & Logistics": 28

@@ -3000,6 +3000,18 @@
     "web": "https://www.fareastfameline.com"
   },
   {
+    "symbol": "FINNO",
+    "name": "FINNOMENA PUBLIC COMPANY LIMITED",
+    "market": "SET",
+    "industry": "Financials",
+    "sector": "Finance & Securities",
+    "address": "923 Block 28 Building A, 2nd and 3rd Floor Soi Chula 8, Wang Mai Sub-district/Sub-area, Pathum Wan District/Area Bangkok",
+    "zip": "10330",
+    "tel": "0-2026-5100",
+    "fax": "-",
+    "web": "www.finnomena.com"
+  },
+  {
     "symbol": "FLE",
     "name": "Frontline Engineering Public Company Limited",
     "market": "mai",
@@ -3406,18 +3418,6 @@
     "tel": "0-2504-5237-39",
     "fax": "-",
     "web": "www.greenresources.co.th"
-  },
-  {
-    "symbol": "GROREIT",
-    "name": "GRANDE ROYAL ORCHID HOSPITALITY REAL ESTATE INVESTMENT TRUST WITH BUY-BACK CONDITION",
-    "market": "SET",
-    "industry": "Property & Construction",
-    "sector": "Property Fund & REITs",
-    "address": "9th and 24th Floor, Siam Piwat Tower Building, 989 Rama 1 Road, Pathumwan Bangkok",
-    "zip": "10330",
-    "tel": "0-2659-8888",
-    "fax": "0-2659-8860",
-    "web": "www.one-asset.com"
   },
   {
     "symbol": "GST",
@@ -8193,7 +8193,7 @@
     "zip": "10400",
     "tel": "0-2029-7888",
     "fax": "0-2029-7879",
-    "web": "www.skyict.co.th"
+    "web": "https://www.skyict.com"
   },
   {
     "symbol": "SLP",
